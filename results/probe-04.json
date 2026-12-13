@@ -1,0 +1,79 @@
+{
+  "size": "0.4B",
+  "sha256": "947cb9b8013224e06b112b72204256bec65096cc935a7767ce63d8e3ddef83bb",
+  "info": {
+    "device": "cuda",
+    "lora_layers": 144,
+    "trainable": 7077888,
+    "total": 457912320,
+    "kernel": "torch"
+  },
+  "torch": "2.8.0+cu128",
+  "gpu": "NVIDIA GeForce RTX 3060",
+  "tasks": {
+    "direct": {
+      "n": 48,
+      "correct": 27,
+      "accuracy": 0.5625,
+      "paired_correct": 4,
+      "first_choice": 43,
+      "top_is_label": 0
+    },
+    "noise": {
+      "n": 48,
+      "correct": 24,
+      "accuracy": 0.5,
+      "paired_correct": 0,
+      "first_choice": 48,
+      "top_is_label": 0
+    },
+    "update": {
+      "n": 48,
+      "correct": 9,
+      "accuracy": 0.1875,
+      "paired_correct": 0,
+      "first_choice": 29,
+      "top_is_label": 0
+    },
+    "action": {
+      "n": 48,
+      "correct": 26,
+      "accuracy": 0.5416666666666666,
+      "paired_correct": 2,
+      "first_choice": 46,
+      "top_is_label": 0
+    }
+  },
+  "natural": {
+    "direct": {
+      "n": 48,
+      "correct": 48,
+      "accuracy": 1,
+      "paired_correct": 24
+    },
+    "noise": {
+      "n": 48,
+      "correct": 48,
+      "accuracy": 1,
+      "paired_correct": 24
+    },
+    "update": {
+      "n": 48,
+      "correct": 41,
+      "accuracy": 0.8541666666666666,
+      "paired_correct": 17
+    },
+    "action": {
+      "n": 48,
+      "correct": 32,
+      "accuracy": 0.6666666666666666,
+      "paired_correct": 8
+    }
+  },
+  "seconds": 21.757,
+  "eval_MiB": 1986.2,
+  "train_MiB": 2320.9,
+  "train_tokens": 512,
+  "loss": 0.12349288165569305,
+  "grad_norm": 0.946580708026886
+}
